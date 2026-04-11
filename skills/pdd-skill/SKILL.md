@@ -20,6 +20,7 @@ These rules apply across ALL steps:
 - **Record as you go:** Append questions, answers, and findings to project files in real time — don't batch-write at the end.
 - **Mermaid diagrams:** Include diagrams for architectures, data flows, and component relationships in research and design documents.
 - **Sources:** Cite references and links in research documents when based on external materials.
+- **Source archival:** All user-provided materials (content snippets, links, docs, and other inputs) MUST be stored as original sources under `{project_dir}/sources/`.
 
 ## Parameters
 
@@ -32,6 +33,15 @@ These rules apply across ALL steps:
 - You MUST derive `task_name` from the rough idea as kebab-case
 - You MUST NOT overwrite an existing project directory — ask for a new path if it already has contents
 
+## Source Handling Rules
+
+For every user-provided input (direct text, file path, URL, screenshots, docs, pasted notes):
+
+- You MUST save it under `{project_dir}/sources/` as a primary source record.
+- You MUST preserve the original content exactly as provided when possible.
+- You MUST include provenance metadata in each source file (at minimum: input type, original location if any, and capture timestamp).
+- You MUST reference these source records when writing requirements and research artifacts.
+
 ## Steps
 
 ### 1. Create Project Structure
@@ -40,6 +50,7 @@ Create the directory and initial files:
 - `{project_dir}/rough-idea.md` — the provided rough idea
 - `{project_dir}/requirements.md` — Q&A record (initially empty)
 - `{project_dir}/research/` — directory for research notes
+- `{project_dir}/sources/` — directory for source-of-truth user-provided materials
 
 
 ### 2. Initial Process Planning
